@@ -1,0 +1,152 @@
+=== Detection Report ===
+
+[!] Unknown process detected: system idle process
+[!] Unknown process detected: system
+[!] Unknown process detected: 
+[!] Unknown process detected: registry
+[!] Unknown process detected: smss.exe
+[!] Unknown process detected: python.exe
+[!] Suspicious path: python.exe running from c:\users\91767\appdata\local\programs\python\python314\python.exe
+[!] Unknown process detected: nvcontainer.exe
+[!] Unknown process detected: wininit.exe
+[!] Unknown process detected: lively.exe
+[!] Unknown process detected: lsaiso.exe
+[!] Unknown process detected: lsass.exe
+[!] Unknown process detected: code.exe
+[!] Suspicious path: code.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\code.exe
+[!] Unknown process detected: fontdrvhost.exe
+[!] Unknown process detected: runtimebroker.exe
+[!] Unknown process detected: chatgpt.exe
+[!] Unknown process detected: nvdisplay.container.exe
+[!] Unknown process detected: monotificationux.exe
+[!] Unknown process detected: nvidia overlay.exe
+[!] Unknown process detected: nvdisplay.container.exe
+[!] Unknown process detected: shellexperiencehost.exe
+[!] Unknown process detected: runtimebroker.exe
+[!] Unknown process detected: amdfendrsr.exe
+[!] Unknown process detected: code.exe
+[!] Suspicious path: code.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\code.exe
+[!] Unknown process detected: atiesrxx.exe
+[!] Unknown process detected: razercentralservice.exe
+[!] Unknown process detected: gameinputredistservice.exe
+[!] Unknown process detected: omencap.exe
+[!] Unknown process detected: code.exe
+[!] Suspicious path: code.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\code.exe
+[!] Unknown process detected: memcompression
+[!] Unknown process detected: runtimebroker.exe
+[!] Unknown process detected: hp-one-agent-service.exe
+[!] Unknown process detected: touchpointanalyticsclientservice.exe
+[!] Unknown process detected: code.exe
+[!] Suspicious path: code.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\code.exe
+[!] Unknown process detected: fontdrvhost.exe
+[!] Unknown process detected: nvsphelper64.exe
+[!] Unknown process detected: unsecapp.exe
+[!] Unknown process detected: wshelper.exe
+[!] Suspicious path: discord.exe running from c:\users\91767\appdata\local\discord\app-1.0.9234\discord.exe
+[!] Unknown process detected: wmiprvse.exe
+[!] Unknown process detected: vgtray.exe
+[!] Unknown process detected: apphelpercap.exe
+[!] Suspicious path: discord.exe running from c:\users\91767\appdata\local\discord\app-1.0.9234\discord.exe
+[!] Unknown process detected: cmd.exe
+[!] Unknown process detected: touchpointgpuinfo.exe
+[!] Unknown process detected: etdservice.exe
+[!] Unknown process detected: cortexlauncherservice.exe
+[!] Unknown process detected: spoolsv.exe
+[!] Unknown process detected: wsnativepushservice.exe
+[!] Suspicious path: wsnativepushservice.exe running from c:\users\91767\appdata\local\wondershare\wondershare nativepush\wsnativepushservice.exe
+[!] Unknown process detected: wlanext.exe
+[!] Unknown process detected: conhost.exe
+[!] Unknown process detected: ibtsiva.exe
+[!] Unknown process detected: gamemanagerservice3.exe
+[!] Unknown process detected: secomn64.exe
+[!] Unknown process detected: vmnetdhcp.exe
+[!] Unknown process detected: vmware-authd.exe
+[!] Unknown process detected: rtkauduservice64.exe
+[!] Unknown process detected: vmware-usbarbitrator64.exe
+[!] Unknown process detected: vmnat.exe
+[!] Unknown process detected: nvcontainer.exe
+[!] Unknown process detected: wildtangenthelperservice.exe
+[!] Unknown process detected: logi_lamparray_service.exe
+[!] Unknown process detected: atieclxx.exe
+[!] Unknown process detected: code.exe
+[!] Suspicious path: code.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\code.exe
+[!] Suspicious path: discord.exe running from c:\users\91767\appdata\local\discord\app-1.0.9234\discord.exe
+[!] Unknown process detected: aggregatorhost.exe
+[!] Unknown process detected: unsecapp.exe
+[!] Unknown process detected: uihost.exe
+[!] Unknown process detected: wmiprvse.exe
+[!] Unknown process detected: chatgpt.exe
+[!] Unknown process detected: runtimebroker.exe
+[!] Unknown process detected: gameinputredistservice.exe
+[!] Unknown process detected: securityhealthservice.exe
+[!] Unknown process detected: nvidia overlay.exe
+[!] Unknown process detected: sihost.exe
+[!] Unknown process detected: rtkauduservice64.exe
+[!] Unknown process detected: bridgecommunication.exe
+[!] Unknown process detected: riotclientservices.exe
+[!] Unknown process detected: gamingservicesnet.exe
+[!] Unknown process detected: code.exe
+[!] Suspicious path: code.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\code.exe
+[!] Suspicious path: discord.exe running from c:\users\91767\appdata\local\discord\app-1.0.9234\discord.exe
+[!] Unknown process detected: powershell.exe
+[!] Unknown process detected: smartscreen.exe
+[!] Unknown process detected: omeninstallmonitor.exe
+[!] Unknown process detected: nvidia overlay.exe
+[!] Unknown process detected: servicehost.exe
+[!] Unknown process detected: sysinfocap.exe
+[!] Unknown process detected: code.exe
+[!] Suspicious path: code.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\code.exe
+[!] Unknown process detected: dwm.exe
+[!] Unknown process detected: taskhostw.exe
+[!] Unknown process detected: whatsapp.root.exe
+[!] Unknown process detected: searchhost.exe
+[!] Unknown process detected: runtimebroker.exe
+[!] Unknown process detected: onedrive.exe
+[!] Suspicious path: onedrive.exe running from c:\users\91767\appdata\local\microsoft\onedrive\onedrive.exe
+[!] Unknown process detected: officeclicktorun.exe
+[!] Unknown process detected: systemsettingsbroker.exe
+[!] Unknown process detected: searchprotocolhost.exe
+[!] Unknown process detected: browser_assistant.exe
+[!] Suspicious path: browser_assistant.exe running from c:\users\91767\appdata\local\programs\opera\assistant\browser_assistant.exe
+[!] Unknown process detected: mpdefendercoreservice.exe
+[!] Unknown process detected: chatgpt.exe
+[!] Unknown process detected: networkcap.exe
+[!] Unknown process detected: nvidia overlay.exe
+[!] Unknown process detected: hpaudioswitch.exe
+[!] Unknown process detected: code.exe
+[!] Suspicious path: code.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\code.exe
+[!] Unknown process detected: etdctrl.exe
+[!] Unknown process detected: filecoauth.exe
+[!] Suspicious path: filecoauth.exe running from c:\users\91767\appdata\local\microsoft\onedrive\26.063.0405.0002_1\filecoauth.exe
+[!] Unknown process detected: startmenuexperiencehost.exe
+[!] Unknown process detected: hpcommrecovery.exe
+[!] Unknown process detected: code.exe
+[!] Suspicious path: code.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\code.exe
+[!] Unknown process detected: browser_assistant.exe
+[!] Suspicious path: browser_assistant.exe running from c:\users\91767\appdata\local\programs\opera\assistant\browser_assistant.exe
+[!] Unknown process detected: overlayhelper.exe
+[!] Unknown process detected: m365copilot_autostarter.exe
+[!] Unknown process detected: ctfmon.exe
+[!] Unknown process detected: gamingservices.exe
+[!] Unknown process detected: nvidia overlay.exe
+[!] Unknown process detected: browserhost.exe
+[!] Unknown process detected: audiodg.exe
+[!] Unknown process detected: nvcontainer.exe
+[!] Unknown process detected: searchfilterhost.exe
+[!] Unknown process detected: onedrive.sync.service.exe
+[!] Suspicious path: onedrive.sync.service.exe running from c:\users\91767\appdata\local\microsoft\onedrive\26.063.0405.0002_1\onedrive.sync.service.exe
+[!] Suspicious path: discord.exe running from c:\users\91767\appdata\local\discord\app-1.0.9234\discord.exe
+[!] Unknown process detected: diagscap.exe
+[!] Unknown process detected: dllhost.exe
+[!] Unknown process detected: chatgpt.exe
+[!] Unknown process detected: nvcontainer.exe
+[!] Unknown process detected: vmware-tray.exe
+[!] Unknown process detected: riotclientcrashhandler.exe
+[!] Unknown process detected: searchindexer.exe
+[!] Unknown process detected: chatgpt.exe
+[!] Unknown process detected: conhost.exe
+[!] Unknown process detected: openconsole.exe
+[!] Suspicious path: openconsole.exe running from c:\users\91767\appdata\local\programs\microsoft vs code\10c8e557c8\resources\app\node_modules\node-pty\build\release\conpty\openconsole.exe
+[!] Unknown process detected: nissrv.exe
+[!] Suspicious path: discord.exe running from c:\users\91767\appdata\local\discord\app-1.0.9234\discord.exe
+[!] Suspicious service: NativePushService → "C:\Users\91767\AppData\Local\Wondershare\Wondershare NativePush\WsNativePushService.exe"
